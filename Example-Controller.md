@@ -8,9 +8,9 @@
 namespace App\Http\Controllers;
 
 use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-use ctf0\Tager\Controllers\TagController as Tags;
+use ctf0\Tager\Controllers\TagosController;
 
-class TagController extends Tags
+class TagController extends TagosController
 {
     public function __construct()
     {
