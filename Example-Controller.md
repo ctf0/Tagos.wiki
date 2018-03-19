@@ -1,3 +1,9 @@
+- config
+```php
+'controller' => 'TagController',
+```
+
+- controller
 ```php
 namespace App\Http\Controllers;
 
