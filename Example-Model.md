@@ -9,8 +9,9 @@ namespace App;
 
 use ctf0\Odin\Traits\Revisions;
 use Spatie\Tags\Tag as Spatie;
+use OwenIt\Auditing\Contracts\Auditable as AuditableContract;
 
-class ExampleModel extends Spatie
+class ExampleModel extends Spatie implements AuditableContract
 {
     use Revisions;
 }
