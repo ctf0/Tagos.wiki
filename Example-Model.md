@@ -1,16 +1,16 @@
 - config
 ```php
-'model' => App\Models\Tag::class,
+'model' => App\ExampleModel::class,
 ```
 
 - model
 ```php
-namespace App\Models;
+namespace App;
 
 use ctf0\Odin\Traits\Revisions;
 use Spatie\Tags\Tag as Spatie;
 
-class Tag extends Spatie
+class ExampleModel extends Spatie
 {
     use Revisions;
 }
