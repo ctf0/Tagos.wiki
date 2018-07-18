@@ -1,3 +1,3 @@
-Welcome to the Tager wiki!
+Welcome to Tagos wiki!
 
 > - remove any packages registration that you may already have in your app from [manager.js](https://github.com/ctf0/Tagos/blob/master/src/resources/assets/js/manager.js) to avoid duplications and keep your files as small as possible.
